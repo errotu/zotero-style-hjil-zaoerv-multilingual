@@ -82,7 +82,7 @@ The following applies to the field *Extra*:
 The complete citation, as customary in the country of origin, is to be entered as a line in the field *Extra (Extra)*:
  
 ```
-Citation Label: Cour de cassation (France), <i>Arrêt Dassonville</i>, 11 juillet 1974, n° 74-1234
+Annote: Cour de cassation (France), <i>Arrêt Dassonville</i>, 11 juillet 1974, n° 74-1234
 ```
  
 - Where this line is present, **all other fields** of the item are disregarded for the footnote.
@@ -97,12 +97,13 @@ Citation Label: Cour de cassation (France), <i>Arrêt Dassonville</i>, 11 juille
 **Treaties and legal acts (item type *Statute (Gesetz)*)**
 - *Name of Act (Name des Erlasses)* is the full designation **with date** (`Vienna Convention on the Law of Treaties of 23 May 1969`).
 - *Short Title (Kurztitel)* contains the abbreviation (`Rome I`); *History (Geschichte)* contains the source (`1155 UNTS 331` / `UNTS 1155, 331`, `OJ 2008 L 177/6`).
+- Optionally, a treaty can be marked with the line `type: treaty` in the field *Extra (Extra)* (CSL item type *treaty*, which Zotero does not yet offer). The output is identical; the line only improves compatibility with other citation styles.
 **Working paper (item type *Preprint (Preprint)*)**
 - *Repository (Repositorium)* `SSRN`, *URL (URL)* and *Date (Datum)* are to be entered.
 - *Series (Reihe)* contains the complete series text including the number: `… Research Paper No. 2023 – 16` (not in the field *Series Number (Nummer der Reihe)*).
 - A full stop follows the date only if both series and URL are given; otherwise a comma follows.
 ### 5. Language-Dependent Entries
-The following fields are printed unchanged and must therefore be entered in the language of the manuscript: *History (Geschichte)*, *License (Lizenz)*, *Docket Number (Aktenzeichen)*, *Extra (Extra)* (including `Citation Label:`), as well as the designations of legal acts and documents. An item cited in both languages is to be created in two versions.
+The following fields are printed unchanged and must therefore be entered in the language of the manuscript: *History (Geschichte)*, *License (Lizenz)*, *Docket Number (Aktenzeichen)*, *Extra (Extra)* (including `Annote:`), as well as the designations of legal acts and documents. An item cited in both languages is to be created in two versions.
  
 ### 6. Notes on Incorrect Output
 1. Is the document language set correctly (*Deutsch* or *English*)?
@@ -182,7 +183,7 @@ Für das Feld *Extra* gilt:
 Die vollständige, im Herkunftsland übliche Zitierweise ist als Zeile im Feld *Extra (Extra)* einzutragen:
  
 ```
-Citation Label: Cour de cassation (France), <i>Arrêt Dassonville</i>, 11 juillet 1974, n° 74-1234
+Annote: Cour de cassation (France), <i>Arrêt Dassonville</i>, 11 juillet 1974, n° 74-1234
 ```
  
 - Bei Vorliegen dieser Zeile werden **alle übrigen Felder** des Eintrags für die Fußnote nicht berücksichtigt.
@@ -197,12 +198,13 @@ Citation Label: Cour de cassation (France), <i>Arrêt Dassonville</i>, 11 juille
 **Verträge und Rechtsakte (Eintragstyp *Statute (Gesetz)*)**
 - *Name of Act (Name des Erlasses)* ist die vollständige Bezeichnung **mit Datum** (`Vienna Convention on the Law of Treaties of 23 May 1969`).
 - *Short Title (Kurztitel)* enthält die Abkürzung (`Rome I`), *History (Geschichte)* die Fundstelle (`1155 UNTS 331` / `UNTS 1155, 331`, `OJ 2008 L 177/6`).
+- Optional: Ein Vertrag kann mit der Zeile `type: treaty` im Feld *Extra (Extra)* gekennzeichnet werden (CSL-Typ *treaty*, den Zotero noch nicht anbietet). Die Ausgabe ist identisch; die Zeile verbessert nur die Kompatibilität mit anderen Zitierstilen.
 **Working Paper (Eintragstyp *Preprint (Preprint)*)**
 - *Repository (Repositorium)* `SSRN`, *URL (URL)* und *Date (Datum)* sind einzutragen.
 - *Series (Reihe)* enthält den vollständigen Reihentext einschließlich der Nummer: `… Research Paper No. 2023 – 16` (nicht im Feld *Series Number (Nummer der Reihe)*).
 - Nach dem Datum steht ein Punkt nur, wenn sowohl Reihe als auch URL angegeben sind, andernfalls ein Komma.
 ### 5. Sprachabhängige Angaben
-Die folgenden Felder werden unverändert ausgegeben und müssen daher in der Sprache des Manuskripts angegeben werden: *History (Geschichte)*, *License (Lizenz)*, *Docket Number (Aktenzeichen)*, *Extra (Extra)* (einschließlich `Citation Label:`) sowie die Bezeichnungen von Rechtsakten und Dokumenten. Ein Eintrag, der in beiden Sprachen zitiert wird, ist in zwei Varianten anzulegen.
+Die folgenden Felder werden unverändert ausgegeben und müssen daher in der Sprache des Manuskripts angegeben werden: *History (Geschichte)*, *License (Lizenz)*, *Docket Number (Aktenzeichen)*, *Extra (Extra)* (einschließlich `Annote:`) sowie die Bezeichnungen von Rechtsakten und Dokumenten. Ein Eintrag, der in beiden Sprachen zitiert wird, ist in zwei Varianten anzulegen.
  
 ### 6. Hinweise bei fehlerhafter Ausgabe
 1. Ist die Dokumentsprache korrekt eingestellt (*Deutsch* oder *English*)?

@@ -16,7 +16,7 @@
     <eissn>2942-3562</eissn>
     <issnl>0044-2348</issnl>
     <summary>Footnote citations for the Heidelberg Journal of International Law / ZaöRV, English and German manuscripts in one style. The language follows the DOCUMENT language (Zotero Document Preferences): German terms and dates for German, English for everything else. Footnote-only: no bibliography. The creation of this style was assisted by Claude Sonnet 5.5.</summary>
-    <updated>2026-11-19T23:00:00+00:00</updated>
+    <updated>2026-11-20T10:00:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
 
@@ -440,14 +440,14 @@
     Subsequent reference: Short Title filled = short form "Court, Short title (n. X), pinpoint".
     Short Title empty = full citation again (German rule for German decisions).
     ALWAYS fill Short Title for international decisions.
-      Extra line "Citation Label: ..." -> citation-label: FREE TEXT for decisions of other legal systems. If present, it replaces the structured output
+      Extra line "Annote: ..." -> annote: FREE TEXT for decisions of other legal systems. If present, it replaces the structured output
         (all other case fields are ignored); italics via <i>...</i>; the pinpoint is appended with a comma.
-        Subsequent reference: Short Title filled = Short Title exactly as typed + (n. X) + pinpoint; empty = the full Citation Label again.
+        Subsequent reference: Short Title filled = Short Title exactly as typed + (n. X) + pinpoint; empty = the full Annote again.
   -->
   <macro name="case-first">
     <choose>
-      <if variable="citation-label">
-        <text variable="citation-label"/>
+      <if variable="annote">
+        <text variable="annote"/>
         <text macro="pinpoint-comma"/>
       </if>
       <else>
@@ -541,7 +541,7 @@
   </macro>
   <macro name="case-subsequent">
     <choose>
-      <if variable="citation-label">
+      <if variable="annote">
         <choose>
           <if variable="title-short">
             <group>
@@ -619,7 +619,7 @@
   </macro>
 
   <!--
-    Treaties and legislation (Zotero "Statute").
+    Treaties and legislation (Zotero "Statute"; for treaties optionally with the Extra line "type: treaty", CSL type treaty, which is formatted identically).
     Name of Act -> full designation incl. date, e.g. "Vienna Convention on the Law of Treaties of 23 May 1969"
     Short Title -> abbreviation, printed in brackets on first reference, e.g. "Rome I"
     History -> official publication, verbatim, e.g. "1155 UNTS 331" or "OJ 2008 L 177/6"
@@ -722,7 +722,7 @@
             <else-if type="bill">
               <text macro="bill-first"/>
             </else-if>
-            <else-if type="legislation">
+            <else-if type="legislation treaty">
               <text macro="legislation-first"/>
             </else-if>
             <else>
@@ -738,7 +738,7 @@
             <else-if type="legal_case">
               <text macro="case-subsequent"/>
             </else-if>
-            <else-if type="bill legislation">
+            <else-if type="bill legislation treaty">
               <text macro="doc-subsequent"/>
             </else-if>
             <else>
